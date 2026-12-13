@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from 'next/font/google'
 
 import { SiteNav } from '@/components/site-nav'
 import { ThemeProvider } from '@/components/theme-provider'
+import { SITE_URL } from '@/lib/site'
 import { cn } from '@/lib/utils'
 import './globals.css'
 
@@ -17,9 +18,10 @@ const description = 'A GitHub profile card.'
 
 // app/opengraph-image.tsx supplies og:image; Twitter falls back to it.
 export const metadata: Metadata = {
-  metadataBase: new URL('https://kits.danpoj.site'),
+  metadataBase: new URL(SITE_URL),
   title: 'KITS',
   description,
+  alternates: { canonical: '/' },
   openGraph: { title: 'KITS', description, url: '/', siteName: 'KITS', type: 'website' },
   twitter: { card: 'summary_large_image', title: 'KITS', description },
 }
