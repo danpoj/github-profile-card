@@ -183,7 +183,7 @@ async function graphql<T>(query: string, variables: Record<string, unknown>): Pr
       headers: {
         Authorization: `Bearer ${token}`,
         'Content-Type': 'application/json',
-        'User-Agent': 'kits-cards',
+        'User-Agent': 'github-profile-card',
       },
       body: JSON.stringify({ query, variables }),
     })

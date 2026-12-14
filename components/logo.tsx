@@ -1,7 +1,7 @@
 import { cn } from '@/lib/utils'
 
 /**
- * The kits mark: two overlapping blobs. Light theme draws public/logo-black.svg, dark theme public/logo-white.svg;
+ * The site mark: two overlapping blobs. Light theme draws public/logo-black.svg, dark theme public/logo-white.svg;
  * app/icon.svg (the favicon) switches between the two with the system color scheme, so redraw them together.
  */
 export const BACK =

@@ -18,14 +18,14 @@ export function SiteNav() {
         <span aria-hidden className='text-lg font-light text-muted-foreground/60'>
           /
         </span>
-        <span className='text-[15px] font-semibold tracking-tight'>KITS</span>
+        <span className='text-[15px] font-semibold tracking-tight'>GitHub Profile Card</span>
       </div>
       <div className='flex items-center gap-1'>
         <Button
           variant='ghost'
           size='icon-sm'
           nativeButton={false}
-          render={<a href='https://github.com/danpoj/kits' target='_blank' rel='noreferrer' />}
+          render={<a href='https://github.com/danpoj/github-profile-card' target='_blank' rel='noreferrer' />}
           aria-label='Source on GitHub'
         >
           <IconBrandGithub />

@@ -414,7 +414,7 @@ function languages(profile: Profile, o: CardOptions, width: number, animate: boo
   return { svg: parts.join(''), height: legendTop + (legendRows - 1) * 22 + 22 }
 }
 
-/** Credits kits. */
+/** Credits the site. */
 function footer(width: number): Section {
   return { svg: text(width - PAD, 23, 'm sb foot', SITE_HOST, ' text-anchor="end"'), height: 36 }
 }

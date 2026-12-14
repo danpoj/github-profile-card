@@ -12,7 +12,7 @@ async function request<T>(path: string): Promise<GitHubResult<T>> {
   const headers: HeadersInit = {
     Accept: 'application/vnd.github+json',
     'X-GitHub-Api-Version': '2022-11-28',
-    'User-Agent': 'kits',
+    'User-Agent': 'github-profile-card',
   }
   const token = process.env.GITHUB_TOKEN
   if (token) headers.Authorization = `Bearer ${token}`

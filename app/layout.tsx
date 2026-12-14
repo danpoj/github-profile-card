@@ -19,11 +19,11 @@ const description = 'A GitHub profile card.'
 // app/opengraph-image.tsx supplies og:image; Twitter falls back to it.
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'KITS',
+  title: 'GitHub Profile Card',
   description,
   alternates: { canonical: '/' },
-  openGraph: { title: 'KITS', description, url: '/', siteName: 'KITS', type: 'website' },
-  twitter: { card: 'summary_large_image', title: 'KITS', description },
+  openGraph: { title: 'GitHub Profile Card', description, url: '/', siteName: 'GitHub Profile Card', type: 'website' },
+  twitter: { card: 'summary_large_image', title: 'GitHub Profile Card', description },
 }
 
 export default function RootLayout({

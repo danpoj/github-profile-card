@@ -3,13 +3,13 @@ import type { Metadata } from 'next'
 import { CardPlayground } from '@/components/card-playground'
 import { SITE_URL } from '@/lib/site'
 
-export const metadata: Metadata = { title: 'GitHub Profile Card · KITS' }
+export const metadata: Metadata = { title: 'GitHub Profile Card' }
 
 // Tells search engines what the page is: a free web app that makes GitHub profile cards.
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
-  name: 'KITS GitHub Profile Card',
+  name: 'GitHub Profile Card',
   url: SITE_URL,
   description: 'A GitHub profile card you can drop into any README, with a playground to design it.',
   applicationCategory: 'DeveloperApplication',
